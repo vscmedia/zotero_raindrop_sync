@@ -1,0 +1,43 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+env.txt
+.venv/
+node_modules/
+dist/
+build/
+*.xpi
+
+# Python
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / TypeScript
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# macOS
+._*
+
+# Zotero plugin packages and generated output
+plugin/**/build/
+plugin/**/dist/
+plugin/**/*.xpi
+plugin/**/.web-ext*
+
+# Local sync data and reports
+sync/data/*.json
+
+# Local bibliography exports
+ATF_Original_Bibliography.bib
+ATF_Original_Bibliography.report.txt

@@ -1,0 +1,53 @@
+[[publisher]]
+name = "Elsevier LinkingHub"
+match = "linkinghub.elsevier.com/retrieve/pii/"
+expected_item_type = "journalArticle"
+identifier = "pii"
+
+[[publisher]]
+name = "Taylor & Francis"
+match = "tandfonline.com/doi/"
+expected_item_type = "journalArticle"
+identifier = "doi"
+
+[[publisher]]
+name = "SAGE"
+match = "journals.sagepub.com/doi/"
+expected_item_type = "journalArticle"
+identifier = "doi"
+
+[[publisher]]
+name = "Wiley"
+match = "onlinelibrary.wiley.com/doi/"
+expected_item_type = "journalArticle"
+identifier = "doi"
+
+[[publisher]]
+name = "Springer"
+match = "link.springer.com/article/"
+expected_item_type = "journalArticle"
+identifier = "doi"
+
+[[publisher]]
+name = "ScienceDirect"
+match = "sciencedirect.com/science/article/"
+expected_item_type = "journalArticle"
+identifier = "pii"
+
+[[publisher]]
+name = "JSTOR"
+match = "jstor.org/stable/"
+expected_item_type = "journalArticle"
+identifier = "stable_url"
+
+[[publisher]]
+name = "Cambridge Core"
+match = "cambridge.org/core/journals/"
+expected_item_type = "journalArticle"
+identifier = "doi"
+
+[[publisher]]
+name = "Oxford Academic"
+match = "academic.oup.com/"
+expected_item_type = "journalArticle"
+identifier = "doi"

@@ -1,0 +1,37 @@
+[zotero_sync_inbox]
+name = "Sync Inbox"
+key = "7RW335N6"
+
+[raindrop_sync_inbox]
+name = "Sync Inbox"
+id = "72262858"
+
+[[projects]]
+name = "Filling the Void"
+status = "published"
+raindrop_tag = "proj_ftv"
+zotero_collection_key = "9DZH2MUB"
+
+[[projects]]
+name = "After the Fact"
+status = "published"
+raindrop_tag = "proj_atf"
+zotero_collection_key = "A2BQL5GN"
+
+[[projects]]
+name = "Timeline Media"
+status = "ongoing"
+raindrop_tag = "proj_acsmc"
+zotero_collection_key = "AD9BQWMG"
+
+[[projects]]
+name = "Epistemologies of AI"
+status = "ongoing"
+raindrop_tag = "proj_eoai"
+zotero_collection_key = "8WLE3QCN"
+
+[[projects]]
+name = "Online Misogyny"
+status = "ongoing"
+raindrop_tag = "proj_tate"
+zotero_collection_key = "GFI5YSJL"
